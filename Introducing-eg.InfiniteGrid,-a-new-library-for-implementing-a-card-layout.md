@@ -143,8 +143,8 @@ The following graph represents the average completion time to render a layout ha
 ![Time comparison in card rearrangement of Masonry and eg.InfiniteGrid](https://cloud.githubusercontent.com/assets/1383952/19138007/6407ca7a-8bb3-11e6-89d1-bd8ebea7684b.png)
 
 > **Test Page**  
-> - Masonry: http://codepen.io/sculove/debug/jAKZNE  
-> - eg.InfiniteGrid: http://codepen.io/sculove/debug/rLkZbj  
+> - Masonry: https://codepen.io/sculove/pen/akakBj/
+> - eg.InfiniteGrid: http://codepen.io/sculove/pen/rLkZbj  
 
 The initial speed of eg.InfiniteGrid is 63-167 percent faster for both mobile and desktop. It is faster no less than 130 percent on average, in particular, for mobile of which hardware performance is lower than that of desktop.
 
@@ -323,8 +323,8 @@ To identify that speed, we measured the completion time to render a layout after
 The following video shows how to perform the task of adding cards with text and images included by using Masonry and eg.InfiniteGrid.
 
 > **Test Page**  
-> - Masonry: http://s.codepen.io/sculove/debug/akakBj  
-> - eg.InfiniteGrid: http://s.codepen.io/sculove/debug/KrZmPd    
+> - Masonry: http://s.codepen.io/sculove/pen/akakBj  
+> - eg.InfiniteGrid: http://s.codepen.io/sculove/oen/KrZmPd    
 >  
 > **Test Environment**  
 > - The initial number of cards: 30  
