@@ -2,3 +2,4 @@
 - Grafolio http://www.grafolio.com/works/list.grfl
 - Naver Cafe https://m.cafe.naver.com/PopularArticleList.nhn?cafeId=12048475
 - Naver Modoo https://markethub.modoo.at/
+- Naver SmartEditor
