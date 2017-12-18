@@ -2,7 +2,7 @@ InfiniteGrid 3.0.0 rewrote 2.0.0 to provide various layouts.
 this new version of InfiniteGrid had following features:
 
 1. provides various layouts  
- : GridLayout, JustifiedLayout, FrameLayout, SquareLayout, PackingLayout, ...
+ : [GridLayout](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.GridLayout.html), [JustifiedLayout](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.JustifiedLayout.html), [FrameLayout](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.FrameLayout.html), [SquareLayout](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.SquareLayout.html), [PackingLayout](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.PackingLayout.html), ...
 2. provides horizontal and vertical directions.
    - provides `horizontal` option.
 3. improves usability.
@@ -10,7 +10,7 @@ this new version of InfiniteGrid had following features:
    - No more `count` option is required. It is automatically adjusted internally according to the size of the screen.
 
 ### New Feature
-#### Options
+#### [Options](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.html)
 - useRecycle
 - horizontal
 
