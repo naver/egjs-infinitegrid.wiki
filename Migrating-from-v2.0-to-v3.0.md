@@ -9,6 +9,24 @@ this new version of InfiniteGrid had following features:
  - No more requests. It is caching previous added items.
  - No more `count` option is required. It is automatically adjusted internally according to the size of the screen.
 
+### New Feature
+#### Options
+- useRecycle
+- horizontal
+
+#### Method
+- setLayout
+- getItems
+- setLoadingBar
+- getLoadingBar
+- startLoading
+- endLoading
+
+#### Event
+- added change event
+- added scrollPos, orgScrollPos, isScroll properties on layoutComplete event.
+
+
 ### BREAKING CHANGES
 #### 1. Removed
 ##### Options
@@ -28,19 +46,3 @@ this new version of InfiniteGrid had following features:
 - `append/prepend` methods return this.
 - `isProcessing` methods return loading state.
 
-### New
-#### Options
-- useRecycle
-- horizontal
-
-#### Method
-- setLayout
-- getItems
-- setLoadingBar
-- getLoadingBar
-- startLoading
-- endLoading
-
-#### Event
-- added change event
-- added scrollPos, orgScrollPos, isScroll properties on layoutComplete event.
