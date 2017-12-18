@@ -4,10 +4,10 @@ this new version of InfiniteGrid had following features:
 1. provides various layouts  
  : GridLayout, JustifiedLayout, FrameLayout, SquareLayout, PackingLayout, ...
 2. provides horizontal and vertical directions.
- - provides `horizontal` option.
+   - provides `horizontal` option.
 3. improves usability.
- - No more requests. It is caching previous added items.
- - No more `count` option is required. It is automatically adjusted internally according to the size of the screen.
+   - No more requests. It is caching previous added items.
+   - No more `count` option is required. It is automatically adjusted internally according to the size of the screen.
 
 ### New Feature
 #### Options
