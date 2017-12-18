@@ -15,16 +15,16 @@ this new version of InfiniteGrid had following features:
 - horizontal
 
 #### Method
-- setLayout
-- getItems
-- setLoadingBar
-- getLoadingBar
-- startLoading
-- endLoading
+- [setLayout](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.html#setLayout): After creating the instance of InfiniteGrid, `You should set the layout before using InfiniteGrid.`
+- [getItems](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.html#getItems)
+- [setLoadingBar](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.html#setLoadingBar)
+- [getLoadingBar](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.html#getLoadingBar)
+- [startLoading](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.html#startLoading)
+- [endLoading](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.html#endLoading)
 
 #### Event
-- added change event
-- added scrollPos, orgScrollPos, isScroll properties on layoutComplete event.
+- added [change](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.html#event:change) event
+- added scrollPos, orgScrollPos, isScroll properties on [layoutComplete](https://naver.github.io/egjs-infinitegrid/release/latest/doc/eg.InfiniteGrid.html#event:layoutComplete) event.
 
 
 ### BREAKING CHANGES
