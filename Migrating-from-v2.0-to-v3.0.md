@@ -11,6 +11,9 @@ this new version of InfiniteGrid had following features:
 
 ### BREAKING CHANGES
 #### 1. Removed
+##### Options
+- count
+
 ##### Method
 - isRecycling
 - getTopElement
@@ -26,6 +29,10 @@ this new version of InfiniteGrid had following features:
 - `isProcessing` methods return loading state.
 
 ### New
+#### Options
+- useRecycle
+- horizontal
+
 #### Method
 - setLayout
 - getItems
