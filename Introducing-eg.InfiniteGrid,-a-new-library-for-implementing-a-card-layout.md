@@ -4,9 +4,9 @@ Cards are predominant design pattern that helps users quickly skim and consume v
 
 [NAVER](http://www.naver.com), popular Web portal in South Korea, is also using cards in its services and [NAVER Shopping](http://pc.shopping2.naver.com/) is one of the examples in which this the card-based layout is implemented.
 
-![NAVER Shopping for mobile](http://d2.naver.com/content/images/2016/09/helloworld-1545-2.png)
+![NAVER Shopping for mobile](https://user-images.githubusercontent.com/1383952/34757132-98c85c3c-f612-11e7-8df8-7a735c3a4946.png)
 
-![NAVER Shopping for desktop](http://d2.naver.com/content/images/2016/09/helloworld-1545-3.png)
+![NAVER Shopping for desktop](https://user-images.githubusercontent.com/1383952/34757064-3cee5fc4-f612-11e7-8f39-0f24b1bd8f7f.png)
 
 Before taking up the main subject, I'd like to talk about [Masonry](http://masonry.desandro.com/), an open source library that helps you easily implement this layout. 
 This grid layout library, made by David DeSandro, has racked up more than 10,000 GitHub stars, which means it gains huge popularity among developers; it is easy to use and supports a number of third-party products. NAVER Shopping, in fact, was initially implemented by using Masonry. However, it has now been replaced by [eg.InfiniteGrid](http://naver.github.io/egjs/latest/doc/eg.InfiniteGrid.html), one of the [egjs](https://github.com/naver/egjs) modules.
