@@ -1,0 +1,1 @@
+move to https://medium.com/@sculove/card-based-design-and-eg-infinitegrid-3-0-a84616496671
