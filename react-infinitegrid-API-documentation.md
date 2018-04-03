@@ -1,4 +1,20 @@
 
+## Prop Types
+|property|type|default|description|
+|---|-----|---|-----------|
+|tag|String|"div"|The tag name of container|
+|threshold|Number|100|The threshold size of an event area where card elements are added to a layout.|
+|isOverflowScroll|Boolean|false|Indicates whether overflow:scroll is applied|
+|isEqualSize|Boolean|false|Indicates whether sizes of all card elements are equal to one another. If sizes of card elements to be arranged are all equal and this option is set to "true", the performance of layout arrangement can be improved.|
+|useRecycle|Boolean|true|Indicates whether keep the number of DOMs is maintained. If the useRecycle value is 'true', keep the number of DOMs is maintained. If the useRecycle value is 'false', the number of DOMs will increase as card elements are added.|
+|horizontal|Boolean|false|Direction of the scroll movement (true: horizontal, false: vertical)
+|onAppend|Function||This event is fired when a card element must be added at the bottom or right of a layout because there is no card to be displayed on screen when a user scrolls near bottom or right.|
+|onPrepend|Function||This event is fired when a card element must be added at the top or left of a layout because there is no card to be displayed on screen when a user scrolls near top or left.|
+|onLayoutComplete|Function||This event is fired when layout is successfully arranged through a call to the append(), prepend(), or layout() method.|
+|onImageError|Function||This event is fired when an error occurs in the image.|
+|onChange|Function||This event is fired when the user scrolls.|
+
+
 ## events
 ### onAppend(options)
 This event is fired when a card element must be added at the bottom or right of a layout because there is no card to be displayed on screen when a user scrolls near bottom or right.
