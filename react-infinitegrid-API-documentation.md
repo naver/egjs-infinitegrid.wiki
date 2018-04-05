@@ -20,11 +20,17 @@ Specifies the Loading Bar to use for append or prepend items.
 
 ```jsx
 // appending
-<GridLayout loadingBar={<LoadingBar append>LOADINGBAR</LoadingBar>}>{this.state.list}</GridLayout>
+<GridLayout loadingBar={<LoadingBar append>LOADINGBAR</LoadingBar>}>
+    {this.state.list}
+</GridLayout>
 // prepending
-<GridLayout loadingBar={<LoadingBar prepend>LOADINGBAR</LoadingBar>}>{this.state.list}</GridLayout>
+<GridLayout loadingBar={<LoadingBar prepend>LOADINGBAR</LoadingBar>}>
+    {this.state.list}
+</GridLayout>
 // end loading
-<GridLayout loadingBar={}>{this.state.list}</GridLayout>
+<GridLayout loadingBar={}>
+    {this.state.list}
+</GridLayout>
 ```
 
 ## events
