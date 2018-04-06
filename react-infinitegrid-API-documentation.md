@@ -9,7 +9,7 @@
 |isEqualSize|Boolean|false|Indicates whether sizes of all card elements are equal to one another. If sizes of card elements to be arranged are all equal and this option is set to "true", the performance of layout arrangement can be improved.|
 |useRecycle|Boolean|true|Indicates whether keep the number of DOMs is maintained. If the useRecycle value is 'true', keep the number of DOMs is maintained. If the useRecycle value is 'false', the number of DOMs will increase as card elements are added.|
 |horizontal|Boolean|false|Direction of the scroll movement (true: horizontal, false: vertical)
-|loading|Component, Boolean|null|Specifies the Loading Bar to use for append or prepend items.
+|loading|Component, Boolean|false|Specifies the Loading Bar to use for append or prepend items.
 |percentage|Boolean|false|Set percent position.|
 |onAppend|Function||This event is fired when a card element must be added at the bottom or right of a layout because there is no card to be displayed on screen when a user scrolls near bottom or right.|
 |onPrepend|Function||This event is fired when a card element must be added at the top or left of a layout because there is no card to be displayed on screen when a user scrolls near top or left.|
