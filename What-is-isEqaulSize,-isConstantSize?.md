@@ -5,7 +5,7 @@ What is isEqaulSize, isConstantSize?
 |Layouts|   isEqualSize | isConstantSize |
 |---|-------|-------|
 |GridLayout| ? | ?|
-|JustifiedLayout| ? | ?|
-|FrameLayout| ? | ?|
-|SquareLayout| ? | ?|
-|PackingLayout| ? | ?|
+|JustifiedLayout| ? | O |
+|FrameLayout| X | X |
+|SquareLayout| O | ? |
+|PackingLayout| ? | O |
