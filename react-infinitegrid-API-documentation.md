@@ -21,13 +21,15 @@
 Specifies the Loading Bar to use for append or prepend items.
 
 ```jsx
-// appending
-<GridLayout loading={<LoadingBar append>LOADINGBAR</LoadingBar>}>
+
+
+// only lock
+<GridLayout loading={true}>
     {this.state.list}
 </GridLayout>
 
-// prepending
-<GridLayout loading={<LoadingBar prepend>LOADINGBAR</LoadingBar>}>
+// show loading bar
+<GridLayout loading={<div>LOADINGBAR</div>}>
     {this.state.list}
 </GridLayout>
 
