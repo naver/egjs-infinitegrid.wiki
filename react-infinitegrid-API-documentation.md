@@ -7,7 +7,7 @@
 |margin|Number|0|The margin used to create space around items
 |isOverflowScroll|Boolean|false|Indicates whether overflow:scroll is applied|
 |isEqualSize|Boolean|false|Indicates whether sizes of all card elements are equal to one another. If sizes of card elements to be arranged are all equal and this option is set to "true", the performance of layout arrangement can be improved.|
-|isConstantSize|Boolean| 불변의 사이즈!!
+|isConstantSize|Boolean| false | Indicates whether sizes of all card elements does not change.
 |useRecycle|Boolean|true|Indicates whether keep the number of DOMs is maintained. If the useRecycle value is 'true', keep the number of DOMs is maintained. If the useRecycle value is 'false', the number of DOMs will increase as card elements are added.|
 |horizontal|Boolean|false|Direction of the scroll movement (true: horizontal, false: vertical)
 |loading|Component, Boolean|false|Specifies the Loading Bar to use for append or prepend items.
