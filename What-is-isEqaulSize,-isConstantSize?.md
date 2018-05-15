@@ -6,11 +6,8 @@
 |Performance boost| X | O | O
 |Variable Size| O | O | X
 |Block Error| Error | X | X
-
-|Layouts|   isEqualSize | isConstantSize |
-|---|-------|-------|
-|GridLayout|  ? | ?|
-|JustifiedLayout| ? | O |
-|FrameLayout|  X | X |
-|SquareLayout|  O | ? |
-|PackingLayout|  ? | O |
+|GridLayout| ?| ? | ?|
+|JustifiedLayout| | | O |
+|FrameLayout| | O | O |
+|SquareLayout| |  | O |
+|PackingLayout|  | | O |
