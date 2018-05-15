@@ -6,7 +6,7 @@
 |Performance boost| X | O | O
 |Variable Size| O | O | X
 |Block Error| Error | X | X
-|:---:|:-------:|:-------:|:-------:|
+|||||
 |GridLayout| ?| ? | ?|
 |JustifiedLayout| | | O |
 |FrameLayout| | O | O |
