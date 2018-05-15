@@ -8,7 +8,7 @@
 |Block Error| Error | X | X
 |||||
 |GridLayout| ?| ? | ?|
-|JustifiedLayout| | | O |
-|FrameLayout| | O | O |
-|SquareLayout| | O | O |
-|PackingLayout|  | | O |
+|JustifiedLayout| X | ? | O |
+|FrameLayout| X | O | O |
+|SquareLayout| X | O | O |
+|PackingLayout| X | ? | O |
