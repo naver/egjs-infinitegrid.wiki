@@ -1,4 +1,3 @@
-# What is isEqaulSize, isConstantSize?
 
 ||Normal|   isEqualSize | isConstantSize |
 |:---:|:-------:|:-------:|:-------:|
