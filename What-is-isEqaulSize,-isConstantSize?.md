@@ -10,5 +10,5 @@
 |GridLayout| ?| ? | ?|
 |JustifiedLayout| | | O |
 |FrameLayout| | O | O |
-|SquareLayout| |  | O |
+|SquareLayout| | O | O |
 |PackingLayout|  | | O |
