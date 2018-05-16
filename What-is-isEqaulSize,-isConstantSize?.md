@@ -13,4 +13,4 @@
 |PackingLayout|  | ? | Recommend |
 
 
-* Infinitegrid will change from recommendation to auto apply from ```3.4.0``` version.
+* **Infinitegrid will change from recommendation to auto apply from ```3.4.0``` version.**
