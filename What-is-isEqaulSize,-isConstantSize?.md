@@ -6,8 +6,8 @@
 |Variable Size| O | O | X
 |Block Error| Error | X | X
 |||||
-|GridLayout|Default| ? | ?|
-|JustifiedLayout| X | ? | Default |
-|FrameLayout| X | O | O |
-|SquareLayout| X | O | O |
-|PackingLayout| X | ? | O |
+|GridLayout|Default| ? | ? |
+|JustifiedLayout| ? | ? | Recommend |
+|FrameLayout| X | Recommend | Recommend |
+|SquareLayout| X | Recommend | Recommend |
+|PackingLayout| X | ? | Recommend |
