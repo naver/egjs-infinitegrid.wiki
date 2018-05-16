@@ -7,7 +7,7 @@
 |Block Error| Error | X | X
 |||||
 |GridLayout|Default| ? | ? |
-|JustifiedLayout| ? | ? | Recommend |
-|FrameLayout| X | Recommend | Recommend |
-|SquareLayout| X | Recommend | Recommend |
-|PackingLayout| X | ? | Recommend |
+|JustifiedLayout|  | ? | Recommend |
+|FrameLayout|  | Recommend | Recommend |
+|SquareLayout|  | Recommend | Recommend |
+|PackingLayout|  | ? | Recommend |
