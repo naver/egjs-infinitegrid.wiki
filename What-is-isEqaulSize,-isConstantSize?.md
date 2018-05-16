@@ -11,3 +11,6 @@
 |FrameLayout|  | Recommend | Recommend |
 |SquareLayout|  | Recommend | Recommend |
 |PackingLayout|  | ? | Recommend |
+
+
+* Infinitegrid will change from recommendation to auto apply from ```3.4.0``` version.
