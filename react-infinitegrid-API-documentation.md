@@ -54,7 +54,7 @@ Rearranges a layout.
 
 Returns the current state of a module such as location information. You can use the setStatus() method to restore the information returned through a call to this method.
 
-|name|type|default|description|
+
 * return : State object of the react-infinitegrid module
 
 
