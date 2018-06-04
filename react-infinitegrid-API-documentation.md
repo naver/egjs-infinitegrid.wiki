@@ -42,13 +42,17 @@ Specifies the Loading Bar to use for append or prepend items.
 ```
 
 ## Methods
-### layout(isRelayout: bool): this
-*
+### layout(isRelayout?: bool): this
+Rearranges a layout.
+|name|type|default|description|
+|---|---|---|---|
+|isRelayout|Boolean|true|Indicates whether a card element is being relayouted|
+</ko>
 ### getStatus(): object
-*
-### startLoading(isAppend: bool): void
-*
-### endLoading(): void
+Returns the current state of a module such as location information. You can use the setStatus() method to restore the information returned through a call to this method.
+|name|type|default|description|
+* return : State object of the react-infinitegrid module
+
 
 ## Events
 ### onAppend(options)
