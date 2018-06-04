@@ -5,6 +5,7 @@
 |tag|String|"div"|The tag name of container|
 |threshold|Number|100|The threshold size of an event area where card elements are added to a layout.|
 |margin|Number|0|The margin used to create space around items
+|useFit|Boolean|true|The useFit option scrolls upwards so that no space is visible until an item is added.|
 |isOverflowScroll|Boolean|false|Indicates whether overflow:scroll is applied|
 |isEqualSize|Boolean|false|Indicates whether sizes of all card elements are equal to one another. If sizes of card elements to be arranged are all equal and this option is set to "true", the performance of layout arrangement can be improved.|
 |isConstantSize|Boolean| false | Indicates whether sizes of all card elements does not change.
@@ -40,7 +41,16 @@ Specifies the Loading Bar to use for append or prepend items.
 </GridLayout>
 ```
 
-## events
+## Methods
+### layout(isRelayout: bool): this
+*
+### getStatus(): object
+*
+### startLoading(isAppend: bool): void
+*
+### endLoading(): void
+
+## Events
 ### onAppend(options)
 This event is fired when a card element must be added at the bottom or right of a layout because there is no card to be displayed on screen when a user scrolls near bottom or right.
 
