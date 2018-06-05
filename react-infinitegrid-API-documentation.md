@@ -38,15 +38,19 @@ onLayoutComplete = e => {
 
 ### startLoading(component?: JSX, userStyle?: object)
 Start loading for append/prepend during loading data.
+
 * events: onAppend, onPrepend
+
 |name|type|default|description|
 |---|---|---|---|
 |component|JSX||The Loading bar React Component.|
 |userStyle|Object|{display: "block"}|The custom style to apply to this loading bar for start.|
 
 ### endLoading()
-* events: onLayoutComplete
+
 End loading after startLoading() for append/prepend
+
+* events: onLayoutComplete
 
 |name|type|default|description|
 |---|---|---|---|
