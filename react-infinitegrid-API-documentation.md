@@ -22,29 +22,29 @@
 ## loading(Bar)
 
 ```jsx
+render() {
+    return <GridLayout loading={<div className="loadingbar">Loading...</div>}/>;
+}
 onAppend = e => {
-    e.startLoading(); // loading (append)
-    e.startLoading(<div className="loading">loading</div>); // loading bar (append)
-    e.startLoading(<div className="loading">loading</div>, useStyle); // loading bar with userStyle (append)
+    e.startLoading(); // loading or loading bar (append)
+    e.startLoading(useStyle); // loading bar with userStyle (append)
 };
 onPrepend = e => {
-    e.startLoading(); // loading (prepend)
-    e.startLoading(<div className="loading">loading</div>); // loading bar (prepend)
-    e.startLoading(<div className="loading">loading</div>, useStyle); // loading bar with userStyle (prepend)
+    e.startLoading(); // loading or loading bar(prepend)
+    e.startLoading(useStyle); // loading bar with userStyle (prepend)
 };
 onLayoutComplete = e => {
     !e.isLayout && e.endLoading(); // end loading
 }
 ```
 
-### startLoading(component?: JSX, userStyle?: object)
-Start loading for append/prepend during loading data.
+### startLoading(userStyle?: object)
+Start loading for append/prepend during loading data. 
 
 * events: onAppend, onPrepend
 
 |name|type|default|description|
 |---|---|---|---|
-|component|JSX||The Loading bar React Component.|
 |userStyle|Object|{display: "block"}|The custom style to apply to this loading bar for start.|
 
 ### endLoading()
