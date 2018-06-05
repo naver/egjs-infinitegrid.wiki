@@ -32,12 +32,25 @@ onPrepend = e => {
     e.startLoading(<div className="loading">loading</div>, useStyle); // loading bar with userStyle (prepend)
 };
 onLayoutComplete = e => {
-    const {isLayout, endLoading} = e;
-
-    !isLayout && endLoading(); // end loading
+    !e.isLayout && e.endLoading(); // end loading
 }
 ```
 
+### startLoading(component?: JSX, userStyle?: object)
+Start loading for append/prepend during loading data.
+* events: onAppend, onPrepend
+|name|type|default|description|
+|---|---|---|---|
+|component|JSX||The Loading bar React Component.|
+|userStyle|Object|{display: "block"}|The custom style to apply to this loading bar for start.|
+
+### endLoading()
+* events: onLayoutComplete
+End loading after startLoading() for append/prepend
+
+|name|type|default|description|
+|---|---|---|---|
+|userStyle|Object|{display: "none"}|The custom style to apply to this loading bar for end.|
 
 ## Methods
 ### layout(isRelayout?: bool): this
