@@ -12,17 +12,29 @@
 |useRecycle|Boolean|true|Indicates whether keep the number of DOMs is maintained. If the useRecycle value is 'true', keep the number of DOMs is maintained. If the useRecycle value is 'false', the number of DOMs will increase as card elements are added.|
 |status|Object|null|State object of the react-infinitegrid module|
 |horizontal|Boolean|false|Direction of the scroll movement (true: horizontal, false: vertical)
-|loading|Component, Boolean|false|Specifies the Loading Bar to use for append or prepend items.
 |onAppend|Function||This event is fired when a card element must be added at the bottom or right of a layout because there is no card to be displayed on screen when a user scrolls near bottom or right.|
 |onPrepend|Function||This event is fired when a card element must be added at the top or left of a layout because there is no card to be displayed on screen when a user scrolls near top or left.|
 |onLayoutComplete|Function||This event is fired when layout is successfully arranged through a call to the append(), prepend(), or layout() method.|
 |onImageError|Function||This event is fired when an error occurs in the image.|
 |onChange|Function||This event is fired when the user scrolls.|
 
-## loadingBar
-Specifies the Loading Bar to use for append or prepend items.
-
+## loading(Bar)
 ```jsx
+onAppend = e => {
+    e.startLoading(); // loading (append)
+    e.startLoading(<div className="loading">loading</div>); // loading bar (append)
+    e.startLoading(<div className="loading">loading</div>, useStyle); // loading bar with userStyle (append)
+};
+onPrepend = e => {
+    e.startLoading(); // loading (prepend)
+    e.startLoading(<div className="loading">loading</div>); // loading bar (prepend)
+    e.startLoading(<div className="loading">loading</div>, useStyle); // loading bar with userStyle (prepend)
+};
+onLayoutComplete = e => {
+    !e.isLayout && (e.endLoading()); // end loading
+}
+```
+
 
 
 // only lock
@@ -65,6 +77,7 @@ This event is fired when a card element must be added at the bottom or right of 
 |name|type|description|
 |---|---------------|---|
 |groupKey|Number, String|The group key of the first group visible on the screen|
+|startLoading|Function|Start loading for append loading data.|
 
 ### onPrepend(options)
 
@@ -73,7 +86,7 @@ This event is fired when a card element must be added at the top or left of a la
 |name|type|description|
 |---|---------------|---|
 |groupKey|Number, String|The group key of the first group visible on the screen|
-
+|startLoading|Function|Start loading for prepend loading data.|
 
 ### onChange(options)
 This event is fired when the user scrolls.
@@ -108,4 +121,5 @@ This event is fired when layout is successfully arranged through a call to the a
 |orgScrollPos|Number|Current position of the scroll.|
 |size|Number|The size of container element.|
 |isLayout|Boolean|Returns true if this is an event called by resize event or layout method. Returns false if this is an event called by adding an item.|
+|endLoading|Function|End loading after startLoading() for append/prepend loading data.|
 
