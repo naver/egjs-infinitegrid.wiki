@@ -32,7 +32,9 @@ onPrepend = e => {
     e.startLoading(<div className="loading">loading</div>, useStyle); // loading bar with userStyle (prepend)
 };
 onLayoutComplete = e => {
-    !e.isLayout && (e.endLoading()); // end loading
+    const {isLayout, endLoading} = e;
+
+    !isLayout && endLoading(); // end loading
 }
 ```
 
