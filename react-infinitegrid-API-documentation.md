@@ -19,6 +19,7 @@
 |onChange|Function||This event is fired when the user scrolls.|
 
 ## loading(Bar)
+
 ```jsx
 onAppend = e => {
     e.startLoading(); // loading (append)
@@ -35,23 +36,6 @@ onLayoutComplete = e => {
 }
 ```
 
-
-
-// only lock
-<GridLayout loading={true}>
-    {this.state.list}
-</GridLayout>
-
-// show loading bar
-<GridLayout loading={<div>LOADINGBAR</div>}>
-    {this.state.list}
-</GridLayout>
-
-// end loading
-<GridLayout loading={false}>
-    {this.state.list}
-</GridLayout>
-```
 
 ## Methods
 ### layout(isRelayout?: bool): this
