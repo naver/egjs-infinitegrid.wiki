@@ -80,7 +80,7 @@ This event is fired when a card element must be added at the bottom or right of 
 
 |name|type|description|
 |---|---------------|---|
-|groupKey|Number, String|The group key of the first group visible on the screen|
+|groupKey|Number, String|The group key of the last group visible on the screen|
 |startLoading|Function|Start loading for append loading data.|
 
 ### onPrepend(options)
