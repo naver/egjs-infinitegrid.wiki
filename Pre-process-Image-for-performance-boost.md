@@ -10,4 +10,3 @@ If you set the image's width and height in advance, you can layout faster before
 
 * You only need to add ```data-width``` and ```data-height``` attributes.
 
-[AutoSizer](https://github.com/naver/egjs-infinitegrid/blob/master/src/AutoSizer.js) automatically resizes the image until it is fully loaded.
