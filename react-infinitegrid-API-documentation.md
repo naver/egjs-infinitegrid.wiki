@@ -28,10 +28,12 @@ render() {
 onAppend = e => {
     e.startLoading(); // loading or loading bar (append)
     e.startLoading(useStyle); // loading bar with userStyle (append)
+    e.endLoading(); // stop loading (append) for data error or no data
 };
 onPrepend = e => {
     e.startLoading(); // loading or loading bar(prepend)
     e.startLoading(useStyle); // loading bar with userStyle (prepend)
+    e.endLoading(); // stop loading (prepend) for data error or no data
 };
 onLayoutComplete = e => {
     !e.isLayout && e.endLoading(); // end loading
