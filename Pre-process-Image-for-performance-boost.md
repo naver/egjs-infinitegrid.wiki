@@ -9,3 +9,5 @@ image의 width와 height를 미리 지정해놓으면 이미지가 로드되기 
 ```
 
 오직 **data-width**와 **data-height** 속성만 추가하면 된다.
+
+[AutoSizer](https://github.com/naver/egjs-infinitegrid/blob/master/src/AutoSizer.js)가 이미지의 크기를 자동 조절해준다.
