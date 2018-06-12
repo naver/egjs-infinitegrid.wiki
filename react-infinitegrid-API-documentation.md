@@ -82,6 +82,7 @@ This event is fired when a card element must be added at the bottom or right of 
 |---|---------------|---|
 |groupKey|Number, String|The group key of the last group visible on the screen|
 |startLoading|Function|Start loading for append loading data.|
+|endLoading|Function|End loading after startLoading() for append/prepend loading data.|
 
 ### onPrepend(options)
 
@@ -91,6 +92,7 @@ This event is fired when a card element must be added at the top or left of a la
 |---|---------------|---|
 |groupKey|Number, String|The group key of the first group visible on the screen|
 |startLoading|Function|Start loading for prepend loading data.|
+|endLoading|Function|End loading after startLoading() for append/prepend loading data.|
 
 ### onChange(options)
 This event is fired when the user scrolls.
