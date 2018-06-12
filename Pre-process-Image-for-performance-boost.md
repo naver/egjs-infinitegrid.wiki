@@ -8,6 +8,6 @@ If you set the image's width and height in advance, you can layout faster before
 <img src="..." alt="img" data-width="100" data-height="200"/>
 ```
 
-You only need to add ** data-width ** and ** data-height ** attributes.
+* You only need to add ** data-width ** and ** data-height ** attributes.
 
 [AutoSizer](https://github.com/naver/egjs-infinitegrid/blob/master/src/AutoSizer.js) automatically resizes the image until it is fully loaded.
