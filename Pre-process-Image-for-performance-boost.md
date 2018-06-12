@@ -1,13 +1,13 @@
-이미지를 불러오기 전까지 이미지의 사이즈를 알 수 없다. 그러므로 이미지의 사이즈를 알기 전까지 아이템의 사이즈도 알 수 없기 때문에 layout할 수 없다.
+The size of the image can not be known until the image is loaded. Therefore, you can not layout items because you can not know the size of the item until you know the size of the image.
 
-image의 width와 height를 미리 지정해놓으면 이미지가 로드되기 전에 배치함으로써 사용자에게 더 빠른 화면을 보여줄 수 있다.
+If you set the image's width and height in advance, you can layout faster before the image loads.
 
-사용 방법은 매우 간단하다!!
+### How to use
 
 ```html
 <img src="..." alt="img" data-width="100" data-height="200"/>
 ```
 
-오직 **data-width**와 **data-height** 속성만 추가하면 된다.
+You only need to add ** data-width ** and ** data-height ** attributes.
 
-[AutoSizer](https://github.com/naver/egjs-infinitegrid/blob/master/src/AutoSizer.js)가 이미지의 크기를 자동 조절해준다.
+[AutoSizer](https://github.com/naver/egjs-infinitegrid/blob/master/src/AutoSizer.js) automatically resizes the image until it is fully loaded.
