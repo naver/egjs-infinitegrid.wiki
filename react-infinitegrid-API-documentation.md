@@ -51,7 +51,7 @@ Start loading for append/prepend during loading data.
 
 End loading after startLoading() for append/prepend
 
-* events: onLayoutComplete
+* events: onAppend, onPrepend, onLayoutComplete
 
 |name|type|default|description|
 |---|---|---|---|
