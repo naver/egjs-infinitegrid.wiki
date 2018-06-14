@@ -124,6 +124,7 @@ This event is fired when layout is successfully arranged through a call to the a
 |target|Array| Rearranged card element.
 |groupKey|Number, String|The group key of the first group visible on the screen|
 |isAppend|Boolean|Checks whether the append() method is used to add a card element. It returns true even though the layoutComplete event is fired after the layout() method is called.|
+|fromCache|Boolean|Check whether these items are cache or not|
 |isScroll|Boolean|Checks whether scrolling has occurred after the append(), prepend(), ..., etc method is called|
 |scrollPos|Number|Current scroll position value relative to the infiniteGrid container element.|
 |orgScrollPos|Number|Current position of the scroll.|
