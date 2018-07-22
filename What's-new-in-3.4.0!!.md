@@ -1,10 +1,16 @@
 ## NEW
-* option
+* Options
     * isConstantSize
     * useFit
     * transitionDuration
-
 ## CHANGE
-* method
+* Methods
     * getStatus
     * setStatus
+
+---
+### isContantSize
+### useFit
+### transitionDuration
+### getStatus
+### setStatus
