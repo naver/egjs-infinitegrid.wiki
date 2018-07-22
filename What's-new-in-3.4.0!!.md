@@ -9,5 +9,7 @@
     * setStatus
 
 ---
-### getStatus
+### getStatus(startKey, endKey)
+* It can bring only some of the information through the startKey and endKey.
 ### setStatus
+* The InfiniteGrid handles even when the screen is resized.
