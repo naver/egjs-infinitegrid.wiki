@@ -9,8 +9,5 @@
     * setStatus
 
 ---
-### isContantSize
-### useFit
-### transitionDuration
 ### getStatus
 ### setStatus
