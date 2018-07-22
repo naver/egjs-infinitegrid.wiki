@@ -32,11 +32,31 @@ Indicates whether keep the number of DOMs is maintained. If the useRecycle value
 ## isOverflowScroll [default=false]
 * Indicates whether overflow:scroll is applied
 
+## horizontal [default=false]
+* Direction of the scroll movement (true: horizontal, false: vertical)
 
-	 * @param {Boolean} [options.horizontal=false] Direction of the scroll movement (true: horizontal, false: vertical) <ko>스크롤 이동 방향 (true 가로방향, false 세로방향)</ko>
-	 * @param {Boolean} [options.useFit=true] The useFit option scrolls upwards so that no space is visible until an item is added <ko>위로 스크롤할 시 아이템을 추가하는 동안 보이는 빈 공간을 안보이게 한다.</ko>
-	 * @param {Boolean} [options.isEqualSize=false] Indicates whether sizes of all card elements are equal to one another. If sizes of card elements to be arranged are all equal and this option is set to "true", the performance of layout arrangement can be improved. <ko>카드 엘리먼트의 크기가 동일한지 여부. 배치될 카드 엘리먼트의 크기가 모두 동일할 때 이 옵션을 'true'로 설정하면 레이아웃 배치 성능을 높일 수 있다</ko>
-	 * @param {Boolean} [options.isConstantSize=false] Indicates whether sizes of all card elements does not change, the performance of layout arrangement can be improved. <ko>모든 카드 엘리먼트의 크기가 불변일 때 이 옵션을 'true'로 설정하면 레이아웃 배치 성능을 높일 수 있다</ko>
-	 * @param {Number} [options.transitionDruation=0] Indicates how many seconds a transition effect takes to complete. <ko>트랜지션 효과를 완료하는데 걸리는 시간을 나타낸다.</ko>
-	 * @param {Number} [options.threshold=100] The threshold size of an event area where card elements are added to a layout.<ko>레이아웃에 카드 엘리먼트를 추가하는 이벤트가 발생하는 기준 영역의 크기.</ko>
-	 * @param {String} [options.attributePrefix="data-"] The prefix to use element's data attribute.<ko>엘리먼트의 데이타 속성에 사용할 접두사.</ko>
+## useFit [default=true]
+* The useFit option scrolls upwards so that no space is visible until an item is added
+
+## isEqualSize [default=false]
+* Indicates whether sizes of all card elements are equal to one another. If sizes of card elements to be arranged are all equal and this option is set to "true", the performance of layout arrangement can be improved.
+
+## isConstantSize [default=false]
+* Indicates whether sizes of all card elements does not change, the performance of layout arrangement can be improved.
+
+
+||None|   isEqualSize | isConstantSize |
+|:---:|:-------:|:-------:|:-------:|
+||![normal](https://user-images.githubusercontent.com/3433062/40041387-b98fc9e8-5858-11e8-979a-736126d15310.gif)|![isEqualSize](https://user-images.githubusercontent.com/3433062/40041386-b96580f2-5858-11e8-98a5-7c0383a872dc.gif)|![isConstantSize](https://user-images.githubusercontent.com/3433062/40041385-b93d2094-5858-11e8-9d18-77f95704a214.gif)|
+|Performance boost| X | O | O|
+|Variable Size| O | O | X|
+|Constant Size| X | X | O|
+|Block Error| Error | X | X|
+
+## transitionDruation [default=0]
+* Indicates how many seconds a transition effect takes to complete.
+## threshold [default=100]
+* The threshold size of an event area where card elements are added to a layout.
+
+## attributePrefix [default="data-"]
+* The prefix to use element's data attribute.
