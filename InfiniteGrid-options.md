@@ -3,20 +3,19 @@
 A module used to arrange card elements including content infinitely according to layout type. With this module, you can implement various layouts composed of different card elements whose sizes vary. It guarantees performance by maintaining the number of DOMs the module is handling under any circumstance
 ```html
 <div class="app">
-<div class="item">item1</div>
-<div class="item">item2</div>
-<div class="item">item3</div>
-<div class="item">item4</div>
-<div class="item">item5</div>
+    <div class="item">item1</div>
+    <div class="item">item2</div>
+    <div class="item">item3</div>
+    <div class="item">item4</div>
+    <div class="item">item5</div>
 </div>
 ```
 ```js
 const ig = new eg.InfiniteGrid(".app", {
-  isConstantSize: true,
-  transitionDuration: 0.2,
-  margin: 0,
+    isConstantSize: true,
+    transitionDuration: 0.2,
 });
-ig.setLayout(eg.InfiniteGrid.GridLayout, {align: "center"});
+ig.setLayout(eg.InfiniteGrid.GridLayout, {align: "center", margin: 3});
 ig.layout(true);
 ```
 ---
