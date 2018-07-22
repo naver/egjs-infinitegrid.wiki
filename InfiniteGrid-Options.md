@@ -56,8 +56,9 @@ Indicates whether keep the number of DOMs is maintained. If the useRecycle value
 ## transitionDruation [default=0]
 * Indicates how many seconds a transition effect takes to complete.
 
+<p align="center">
 ![](https://user-images.githubusercontent.com/3433062/43044085-85d76a0e-8dda-11e8-80c2-0e42687ca3cb.gif)
-
+</p>
 ## threshold [default=100]
 * The threshold size of an event area where card elements are added to a layout.
 
