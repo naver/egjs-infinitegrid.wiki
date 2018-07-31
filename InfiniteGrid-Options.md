@@ -35,6 +35,11 @@ Indicates whether keep the number of DOMs is maintained. If the useRecycle value
 ## horizontal [default=false]
 * Direction of the scroll movement (true: horizontal, false: vertical)
 
+|horizontal(true)|horizontal(false)
+|---|---|
+|![](https://user-images.githubusercontent.com/3433062/43436981-c7680238-94c1-11e8-94ae-34398cef8ee6.gif)|![](https://user-images.githubusercontent.com/3433062/43436982-c7949e24-94c1-11e8-8655-a84e54622c8c.gif)|
+
+
 ## useFit [default=true]
 * The useFit option scrolls upwards so that no space is visible until an item is added
 
