@@ -25,7 +25,7 @@ A selector to select card elements that make up the layout
 ## useRecycle [default=true]
 Indicates whether keep the number of DOMs is maintained. If the useRecycle value is 'true', keep the number of DOMs is maintained. If the useRecycle value is 'false', the number of DOMs will increase as card elements are added. 
 
-|Recycle|No Recycle|
+|useRecycle(true)|useRecycle(false)|
 |---|---|
 |![](https://user-images.githubusercontent.com/3433062/43628822-5b2def70-9736-11e8-88a4-ada172eceaae.gif)|![](https://user-images.githubusercontent.com/3433062/43628824-5b5795be-9736-11e8-8fe0-46387595dd7a.gif)|
 
