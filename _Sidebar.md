@@ -10,7 +10,7 @@
 * [What is isEqaulSize, isConstantSize?](https://github.com/naver/egjs-infinitegrid/wiki/What-is-isEqaulSize,-isConstantSize%3F)
 * [Preprocess Image for performance boost](https://github.com/naver/egjs-infinitegrid/wiki/Preprocess-Image-for-performance-boost)
 
-### ```Components```
+### Components
 * [react-infinitegrid](https://github.com/naver/egjs-infinitegrid/tree/master/packages/react-infinitegrid) ([API](https://github.com/naver/egjs-infinitegrid/wiki/react-infinitegrid-API-documentation))
 * [react-layout](https://github.com/naver/egjs-infinitegrid/tree/master/packages/react-layout)
 
