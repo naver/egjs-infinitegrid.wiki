@@ -1,3 +1,5 @@
+## Guide
+
 ### Getting Started
 
 * [Getting Started](https://naver.github.io/egjs-infinitegrid/#started)
