@@ -1,14 +1,14 @@
-## Getting Started
+### Getting Started
 
 * [Getting Started](https://naver.github.io/egjs-infinitegrid/#started)
 * [InfiniteGrid Options](https://naver.github.io/egjs-infinitegrid/#options)
 * [InfiniteGrid 5 Layouts](https://naver.github.io/egjs-infinitegrid/#layouts)
 
-## Usage
+### Usage
 * [What is isEqaulSize, isConstantSize?](https://github.com/naver/egjs-infinitegrid/wiki/What-is-isEqaulSize,-isConstantSize%3F)
 * [Preprocess Image for performance boost](https://github.com/naver/egjs-infinitegrid/wiki/Preprocess-Image-for-performance-boost)
 
-## Posts
+### Posts
 * [Card based design and eg.InfiniteGrid 3.0](https://medium.com/@sculove/card-based-design-and-eg-infinitegrid-3-0-a84616496671)
 * [Migrating from v2.0 to v3.0](https://github.com/naver/egjs-infinitegrid/wiki/Migrating-from-v2.0-to-v3.0)
 * [Introducing eg.InfiniteGrid, a new library for implementing a card layout](https://github.com/naver/egjs-infinitegrid/wiki/Introducing-eg.InfiniteGrid,-a-new-library-for-implementing-a-card-layout)
