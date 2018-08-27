@@ -12,7 +12,7 @@
 
 ### ```Components```
 * [react-infinitegrid](https://github.com/naver/egjs-infinitegrid/tree/master/packages/react-infinitegrid) ([API](https://github.com/naver/egjs-infinitegrid/wiki/react-infinitegrid-API-documentation))
-* [react-layout)(https://github.com/naver/egjs-infinitegrid/tree/master/packages/react-layout)
+* [react-layout](https://github.com/naver/egjs-infinitegrid/tree/master/packages/react-layout)
 
 #### Posts
 * [Card based design and eg.InfiniteGrid 3.0](https://medium.com/@sculove/card-based-design-and-eg-infinitegrid-3-0-a84616496671)
