@@ -51,6 +51,7 @@ InfiniteGrid는 2가지 버전의 react 컴퍼넌트를 지원합니다.
 * FrameLayout 향상
 
 
+
 * Percentage with size or position
 * Template like React Component Item
 * Improve FrameLayout
@@ -59,6 +60,7 @@ and more.
 
 우리 팀은 지속적으로 유지보수를 하고 있으며 앞으로 더 나은 모습으로 찾아뵙겠습니다.
 
+## 이미지 레이아웃 라이브러리 관련 글
 ## Series of “Layout Libraries for Images”
 
 * [Introducing eg.InfiniteGrid, a new library for implementing a card layout](https://github.com/naver/egjs-infinitegrid/wiki/Introducing-eg.InfiniteGrid,-a-new-library-for-implementing-a-card-layout)
