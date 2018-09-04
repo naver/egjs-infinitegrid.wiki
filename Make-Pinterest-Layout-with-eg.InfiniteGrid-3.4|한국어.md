@@ -3,7 +3,7 @@
 * [InfiniteGrid에 대한 설명](https://d2.naver.com/helloworld/0637045)
 
 ## What's New
-### Pinterest Layout(GridLayout with isConstantSize 옵션)
+### Pinterest Layout(GridLayout와 isConstantSize 옵션)
 
  [**GridLayout**](https://naver.github.io/egjs-infinitegrid/#GridLayout)은 너비가 같은 아이템들을 정렬하는 레이아웃입니다. 대표적인 예가 Pinterest의 카드형 UI입니다.
 
