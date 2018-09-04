@@ -9,10 +9,10 @@
 
 The newly added [**isConstantSize**](https://naver.github.io/egjs-infinitegrid/#isconstantsize-defaultfalse) option can maintain the size of the item, regardless of the screen size changes.
 
-You can use [**DOM Recycle**](https://naver.github.io/egjs-infinitegrid/#userecycle-defaulttrue) to create a performance-enhanced Pinterest layout by specifying the **isConstantSize** option to true with **GridLayout**.
+You can use [**DOM Recycle**](https://naver.github.io/egjs-infinitegrid/#userecycle-defaulttrue) to create a performance-enhanced Pinterest layout by specifying the **isConstantSize** option to **true** with **GridLayout**.
 
 
-isConstantSize 옵션은 GridLayout이 아닌 다른 레이아웃을 사용하는 경우라도 아이템 사이즈의 크기가 변하지 않는다면 사용하실 수 있습니다.
+The **isConstantSize** option can be used if the size of the item does not change even if you use a layout other than GridLayout.
 
 <p align="center"><img src="https://user-images.githubusercontent.com/3433062/44641902-75ef2c80-aa04-11e8-8ae8-fda780db25f3.png"/></p>
 
