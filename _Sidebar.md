@@ -15,7 +15,7 @@
 * [react-layout](https://github.com/naver/egjs-infinitegrid/tree/master/packages/react-layout)
 
 ### Posts
-* [Make Pinterest Layout with eg.InfiniteGrid 3.4](https://github.com/naver/egjs-infinitegrid/wiki/Make-Pinterest-Layout-with-eg.InfiniteGrid-3.4/_edit)(한국어)
+* [Make Pinterest Layout with eg.InfiniteGrid 3.4(한국어)](https://github.com/naver/egjs-infinitegrid/wiki/Make-Pinterest-Layout-with-eg.InfiniteGrid-3.4/_edit)
 * [Card based design and eg.InfiniteGrid 3.0](https://medium.com/@sculove/card-based-design-and-eg-infinitegrid-3-0-a84616496671) ([한국어](https://d2.naver.com/helloworld/0637045))
 * [Introducing eg.InfiniteGrid, a new library for implementing a card layout](https://github.com/naver/egjs-infinitegrid/wiki/Introducing-eg.InfiniteGrid,-a-new-library-for-implementing-a-card-layout) ([한국어](https://d2.naver.com/helloworld/4874130))
 * [Migrating from v2.0 to v3.0](https://github.com/naver/egjs-infinitegrid/wiki/Migrating-from-v2.0-to-v3.0)
