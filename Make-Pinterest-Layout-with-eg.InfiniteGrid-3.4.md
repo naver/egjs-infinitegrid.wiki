@@ -37,29 +37,22 @@ ig.layout(true);
 ```
 
 ## Support React Component
-InfiniteGrid는 2가지 버전의 React 컴퍼넌트를 지원합니다.
-* [**react-infinitegrid**](https://github.com/naver/egjs-infinitegrid/tree/master/packages/react-infinitegrid)는 InfiniteGrid의 React 컴퍼넌트
-* [**react-layout**](https://github.com/naver/egjs-infinitegrid/tree/master/packages/react-layout)은 InfiniteGrid의 5가지 레이아웃 기능만 제공하는 React용 레이아웃 전용 컴퍼넌트
+
+InfiniteGrid supports two versions of React components.
+
+* [**react-infinitegrid**](https://github.com/naver/egjs-infinitegrid/tree/master/packages/react-infinitegrid): React Component for InfiniteGrid
+* [**react-layout**](https://github.com/naver/egjs-infinitegrid/tree/master/packages/react-layout): React Component that provides 5 layouts of InfiniteGrid
 
 
 ## What's Next
-항상된 편의성을 제공하기 위해 다음과 같은 작업들을 진행 중입니다.
+We are working on the following tasks in order to provide always-on convenience.
 
+* Support percentage of size and position.
+* Support Template, such as React Component Item.
+* Support various size of FrameLayout
 
-* size와 position의 퍼센트 단위 지원
-* 리액트 컴퍼넌트 아이템같은 Template 지원
-* FrameLayout의 다양한 사이즈 지원
+Please look forward to the next release to come back with a better look.
 
-
-
-* Percentage with size or position
-* Template like React Component Item
-* Improve FrameLayout
-
-
-더 멋진 모습으로 돌아올 다음 릴리즈를 기대 해주세요.
-
-## 이미지 레이아웃 라이브러리 관련 글
 ## Series of “Layout Libraries for Images”
 
 * [Introducing eg.InfiniteGrid, a new library for implementing a card layout](https://github.com/naver/egjs-infinitegrid/wiki/Introducing-eg.InfiniteGrid,-a-new-library-for-implementing-a-card-layout)
