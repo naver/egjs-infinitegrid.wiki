@@ -1,7 +1,3 @@
-# Make Pinterest Layout with eg.InfiniteGrid 3.4
-
-**InfiniteGrid**는 레이아웃 유형에 따라 무한 개의 카드를 정렬하는 모듈입니다. 이 모듈을 사용하면 크기가 다른 카드들을 다양한 레이아웃으로 배치할 수 있습니다. 또한 어떠한 경우에도 모듈이 처리하는 DOM의 수를 유지함으로써 성능을 보장할 수 있습니다.
-
 **InfiniteGrid** is A module used to arrange card elements including content infinitely according to layout type. With this module, you can implement various layouts composed of different card elements whose sizes vary. It guarantees performance by maintaining the number of DOMs the module is handling under any circumstance.
 
 * [More Description for InfiniteGrid](https://medium.com/@sculove/card-based-design-and-eg-infinitegrid-3-0-a84616496671)
@@ -9,9 +5,12 @@
 
 ## What's New
 ### Pinterest Layout(GridLayout with isConstantSize)
- [**GridLayout**](https://naver.github.io/egjs-infinitegrid/#GridLayout)은 너비가 같은 아이템들을 정렬하는 레이아웃입니다. 대표적인 예가 Pinterest의 카드형 UI입니다.
+ [**GridLayout**](https://naver.github.io/egjs-infinitegrid/#GridLayout) is a layout that aligns items that have the same width. A typical example is Pinterest's Card UI.
 
-새롭게 추가된 [**isConstantSize**](https://naver.github.io/egjs-infinitegrid/#isconstantsize-defaultfalse) option은 화면 크기 변화와 상관없이 아이템의 크기를 유지할 수 있습니다. **GridLayout**에 isConstantSize 옵션을 tru로 지정하면 [**DOM Recycle**](https://naver.github.io/egjs-infinitegrid/#userecycle-defaulttrue)을 사용하여 성능이 강화된 Pinterest 레이아웃을 만들 수 있습니다.
+The newly added [**isConstantSize**](https://naver.github.io/egjs-infinitegrid/#isconstantsize-defaultfalse) option can maintain the size of the item, regardless of the screen size changes.
+
+You can use [**DOM Recycle**](https://naver.github.io/egjs-infinitegrid/#userecycle-defaulttrue) to create a performance-enhanced Pinterest layout by specifying the **isConstantSize** option to true with **GridLayout**.
+
 
 isConstantSize 옵션은 GridLayout이 아닌 다른 레이아웃을 사용하는 경우라도 아이템 사이즈의 크기가 변하지 않는다면 사용하실 수 있습니다.
 
