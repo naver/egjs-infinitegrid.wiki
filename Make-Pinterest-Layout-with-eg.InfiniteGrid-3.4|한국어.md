@@ -7,9 +7,9 @@
 
  [**GridLayout**](https://naver.github.io/egjs-infinitegrid/#GridLayout)은 너비가 같은 아이템들을 정렬하는 레이아웃입니다. 대표적인 예가 Pinterest의 카드형 UI입니다.
 
-새롭게 추가된 [**isConstantSize**](https://naver.github.io/egjs-infinitegrid/#isconstantsize-defaultfalse) option은 화면 크기 변화와 상관없이 아이템의 크기를 유지할 수 있습니다. **GridLayout**에 isConstantSize 옵션을 tru로 지정하면 [**DOM Recycle**](https://naver.github.io/egjs-infinitegrid/#userecycle-defaulttrue)을 사용하여 성능이 강화된 Pinterest 레이아웃을 만들 수 있습니다.
+새롭게 추가된 [**isConstantSize**](https://naver.github.io/egjs-infinitegrid/#isconstantsize-defaultfalse) 옵션은 화면 크기 변화와 상관없이 아이템의 크기를 유지할 수 있습니다. **GridLayout**에 **isConstantSize** 옵션을 true로 지정하면 [**DOM Recycle**](https://naver.github.io/egjs-infinitegrid/#userecycle-defaulttrue)을 사용하여 성능이 강화된 Pinterest 레이아웃을 만들 수 있습니다.
 
-isConstantSize 옵션은 GridLayout이 아닌 다른 레이아웃을 사용하는 경우라도 아이템 사이즈의 크기가 변하지 않는다면 사용하실 수 있습니다.
+**isConstantSize** 옵션은 GridLayout이 아닌 다른 레이아웃을 사용하는 경우라도 아이템 사이즈의 크기가 변하지 않는다면 사용하실 수 있습니다.
 
 <p align="center"><img src="https://user-images.githubusercontent.com/3433062/44641902-75ef2c80-aa04-11e8-8ae8-fda780db25f3.png"/></p>
 
