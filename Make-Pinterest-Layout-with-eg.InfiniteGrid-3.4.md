@@ -25,7 +25,7 @@ ig.layout(true);
 ```
 
 ### Support Animation
-[**transitionDuration**](https://naver.github.io/egjs-infinitegrid/#transitionduration-default0) option을 지정하면 화면의 크기 변경시 아이템의 위치와 크기 변화가 애니메이션 되어 컨텐츠에 생동감을 줄 수 있습니다.
+The [**transitionDuration**](https://naver.github.io/egjs-infinitegrid/#transitionduration-default0) option animates the position and size of the item when you change the size of the screen.
 <p align="center"><img src="https://user-images.githubusercontent.com/3433062/43044085-85d76a0e-8dda-11e8-80c2-0e42687ca3cb.gif"/></p>
 
 ```js
