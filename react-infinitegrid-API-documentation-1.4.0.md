@@ -69,6 +69,7 @@ Returns the layouted items.
 |---|---|---|---|
 |includeCached|boolean|false|Indicates whether to include the cached items.|
 
+* return: List of items
 
 ### layout(isRelayout?: boolean): this
 
