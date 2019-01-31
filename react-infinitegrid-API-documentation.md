@@ -62,13 +62,21 @@ End loading after startLoading() for append/prepend
 |userStyle|Object|{display: "none"}|The custom style to apply to this loading bar for end.|
 
 ## Methods
-### layout(isRelayout?: bool): this
+### getItems(includeCached?: boolean): IInfiniteGridItem[]
+Returns the layouted items.
+
+|name|type|default|description|
+|---|---|---|---|
+|includeCached|boolean|false|Indicates whether to include the cached items.|
+
+
+### layout(isRelayout?: boolean): this
 
 Rearranges a layout.
 
 |name|type|default|description|
 |---|---|---|---|
-|isRelayout|Boolean|true|Indicates whether a card element is being relayouted|
+|isRelayout|boolean|true|Indicates whether a card element is being relayouted|
 
 ### getStatus(): object
 
